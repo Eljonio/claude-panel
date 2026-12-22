@@ -2,6 +2,9 @@
 
 [![tests](https://github.com/Eljonio/claude-panel/actions/workflows/test.yml/badge.svg)](https://github.com/Eljonio/claude-panel/actions/workflows/test.yml)
 
+> This is the first release. The newer version also runs in a plain terminal on Windows and macOS. It is the
+> [`panel/`](https://github.com/Eljonio/claude-workbench/tree/main/panel) folder of claude-workbench.
+
 A desktop side panel for people who run several Claude Code sessions at once. It shows every open session with its
 subagents, warns about conflicts between sessions, and runs a separate, locked-down Claude Code "auditor" session that
 reviews what the others are doing and keeps a log of state-changing facts.
